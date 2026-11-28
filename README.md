@@ -31,5 +31,5 @@ python -m http.server 8000
 ## Contact
 
 - Email: osamy5599@gmail.com
-- LinkedIn: [linkedin.com/in/omarsamy-web](https://linkedin.com/in/omarsamy-web)
+- LinkedIn: [linkedin.com/in/omar-askar-840263389](https://www.linkedin.com/in/omar-askar-840263389)
 - GitHub: [@omarsamy-web](https://github.com/omarsamy-web)
